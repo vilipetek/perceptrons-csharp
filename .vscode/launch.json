@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Demo",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Demo/bin/Debug/net10.0/Demo.dll",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        },
+        {
+            "name": "Tests",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/Perceptrons.Tests/bin/Debug/net10.0/Perceptrons.Tests.dll",
+            "args": [
+                "--output",
+                "Detailed"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "preLaunchTask": "build"
+        }
+    ]
+}
